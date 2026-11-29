@@ -1,0 +1,18 @@
+﻿U1 cantilever: pipe D 1.0 m t 30 mm, A 0.09142 m2, I 1.07625e-02 m4, J 2.15249e-02 m4, kappa 0.5, L 10.0 m
+
+Mesh convergence, tip deflection under 100 kN (hand, Timoshenko: -1.50194e-02 m):
+    4 elements (le/D = 2.50): -1.45213e-02  error -3.32 %
+    8 elements (le/D = 1.25): -1.48293e-02  error -1.27 %
+   16 elements (le/D = 0.62): -1.49647e-02  error -0.36 %
+   32 elements (le/D = 0.31): -1.50052e-02  error -0.09 %
+
+Cases at 16 elements (le/D = 0.625); section forces at element midpoints:
+  Py  tip U[1] -1.49647e-02 vs -1.50194e-02 ( 0.36 %) | M2 max error 0.0000 % (root-element 9.68750e+05 vs 9.68750e+05)  PASS
+  Pz  tip U[2] -1.49647e-02 vs -1.50194e-02 ( 0.36 %) | M1 max error 0.0000 % (root-element 9.68750e+05 vs 9.68750e+05)  PASS
+  Fx  tip U[0]  5.20880e-04 vs  5.20880e-04 ( 0.00 %) | N  max error 0.0000 % (root-element 1.00000e+06 vs 1.00000e+06)  PASS
+  Tx  tip U[3]  5.75192e-04 vs  5.75192e-04 ( 0.00 %) | T  max error 0.0000 % (root-element 1.00000e+05 vs 1.00000e+05)  PASS
+  Mz  tip U[1]  2.21228e-02 vs  2.21228e-02 ( 0.00 %) | M2 max error 0.0000 % (root-element 1.00000e+06 vs 1.00000e+06)  PASS
+  Gl  tip U[1] -4.30397e-03 vs -4.31933e-03 ( 0.36 %) | M2 max error 0.0000 % (root-element 3.58077e+05 vs 3.58077e+05)  PASS
+
+action -> section-force component: {'Py': 'M2', 'Pz': 'M1', 'Fx': 'N', 'Tx': 'T', 'Mz': 'M2', 'Gl': 'M2'}
+GATE: PASS

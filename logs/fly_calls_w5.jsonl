@@ -1,0 +1,2 @@
+{"t": 1789916554.9758387, "tag": "p4b_pool", "sugar_hz": 90.0, "bitter_hz": 0.0, "drive": {"sugar": 90.0}, "trials": 1, "t_run_ms": 1000.0, "seed": 11, "mn9_r": 132.0, "mn9_l": 101.0, "mn_all": 48.96, "wall_s": 33.56}
+{"t": 1789916670.6045964, "tag": "p4b_pool", "sugar_hz": 100.0, "bitter_hz": 40.0, "drive": {"sugar": 100.0, "bitter": 40.0}, "trials": 1, "t_run_ms": 1000.0, "seed": 11, "mn9_r": 109.0, "mn9_l": 75.0, "mn_all": 46.21, "wall_s": 37.27}

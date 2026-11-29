@@ -1,0 +1,25 @@
+Pipe D 0.76 m x t 19 mm: A 0.04423 m2, I 3.03776e-03 m4; L 10.0 m, 20 U1 elements, q 10 kN/m
+
+A  simply supported beam, UDL (lumped)
+  max |M| at element midpoints vs statics    U1  1.24375e+05   hand  1.24375e+05   error  0.000 %
+  midspan deflection vs 5qL^4/384EI + shear  U1  2.09158e-03   hand  2.11109e-03   error  0.924 %
+B  fixed-fixed beam, UDL (statically indeterminate)
+  |M| at first element midpoint vs qL^2/12 theory U1  7.12500e+04   hand  7.11458e+04   error  0.146 %
+  midspan deflection vs qL^4/384EI + shear   U1  4.62772e-04   hand  4.78201e-04   error  3.226 %
+C  inclined 3D cantilever, biaxial tip load + torque
+  tip deflection magnitude vs PL^3/3EI + PL/kGA U1  5.26888e-02   hand  5.28122e-02   error  0.234 %
+  |M| at root element midpoint vs P (L - le/2) U1  9.75000e+05   hand  9.75000e+05   error  0.000 %
+  torque vs applied                          U1  5.00000e+04   hand  5.00000e+04   error  0.000 %
+  axial force ~ 0 (checked as |N| + 1 kN vs 1 kN) U1  1.00000e+03   hand  1.00000e+03   error  0.000 %
+D  *BUCKLE capability (cantilever column, axial unit load)
+  *BUCKLE with U1: NOT SUPPORTED (exit 201): ['*ERROR in e_c3d_u1: no dynamic or buckling']
+E  *FREQUENCY capability (cantilever, steel density)
+  *FREQUENCY with U1: NOT SUPPORTED (exit 201): ['*ERROR in e_c3d_u1: no dynamic or buckling']
+
+GATE (A-C within 1 %): FAIL
+
+B2 fixed-fixed midspan deflection, mesh convergence (U1 is a 2-node Timoshenko element)
+   10 elements (le/D 1.32): 4.25243e-04 vs 4.78201e-04  error -11.07 %
+   20 elements (le/D 0.66): 4.62772e-04 vs 4.78201e-04  error -3.23 %
+   40 elements (le/D 0.33): 4.74178e-04 vs 4.78201e-04  error -0.84 %
+   80 elements (le/D 0.16): 4.77185e-04 vs 4.78201e-04  error -0.21 %

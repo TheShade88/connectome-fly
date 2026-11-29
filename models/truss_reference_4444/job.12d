@@ -1,0 +1,120 @@
+ a KNOT without rotation was generated
+        in node            1
+
+ a KNOT without rotation was generated
+        in node            2
+
+ a KNOT without rotation was generated
+        in node            3
+
+ a KNOT without rotation was generated
+        in node            4
+
+ a KNOT without rotation was generated
+        in node            5
+
+ a KNOT without rotation was generated
+        in node            6
+
+ a KNOT without rotation was generated
+        in node            7
+
+ a KNOT without rotation was generated
+        in node            8
+
+ ELEMENT            1 with label "T3D2   R" and with nodes:
+          1          2
+  is expanded into a "C3D8I BR" element with topology:
+          9         36         37         10         12         39         38         11          0          0
+          0
+
+ ELEMENT            2 with label "T3D2   R" and with nodes:
+          2          3
+  is expanded into a "C3D8I BR" element with topology:
+         45         81         82         46         48         84         83         47          0          0
+          0
+
+ ELEMENT            3 with label "T3D2   R" and with nodes:
+          3          4
+  is expanded into a "C3D8I BR" element with topology:
+         90        126        127         91         93        129        128         92          0          0
+          0
+
+ ELEMENT            4 with label "T3D2   R" and with nodes:
+          5          6
+  is expanded into a "C3D8I BR" element with topology:
+        153        180        181        154        156        183        182        155          0          0
+          0
+
+ ELEMENT            5 with label "T3D2   R" and with nodes:
+          6          7
+  is expanded into a "C3D8I BR" element with topology:
+        189        225        226        190        192        228        227        191          0          0
+          0
+
+ ELEMENT            6 with label "T3D2   R" and with nodes:
+          7          8
+  is expanded into a "C3D8I BR" element with topology:
+        234        270        271        235        237        273        272        236          0          0
+          0
+
+ ELEMENT            7 with label "T3D2   R" and with nodes:
+          1          5
+  is expanded into a "C3D8I BR" element with topology:
+         18        162        163         19         21        165        164         20          0          0
+          0
+
+ ELEMENT            8 with label "T3D2   R" and with nodes:
+          2          6
+  is expanded into a "C3D8I BR" element with topology:
+         54        198        199         55         57        201        200         56          0          0
+          0
+
+ ELEMENT            9 with label "T3D2   R" and with nodes:
+          3          7
+  is expanded into a "C3D8I BR" element with topology:
+         99        243        244        100        102        246        245        101          0          0
+          0
+
+ ELEMENT           10 with label "T3D2   R" and with nodes:
+          4          8
+  is expanded into a "C3D8I BR" element with topology:
+        135        279        280        136        138        282        281        137          0          0
+          0
+
+ ELEMENT           11 with label "T3D2   R" and with nodes:
+          1          6
+  is expanded into a "C3D8I BR" element with topology:
+         27        207        208         28         30        210        209         29          0          0
+          0
+
+ ELEMENT           12 with label "T3D2   R" and with nodes:
+          2          5
+  is expanded into a "C3D8I BR" element with topology:
+         63        171        172         64         66        174        173         65          0          0
+          0
+
+ ELEMENT           13 with label "T3D2   R" and with nodes:
+          2          7
+  is expanded into a "C3D8I BR" element with topology:
+         72        252        253         73         75        255        254         74          0          0
+          0
+
+ ELEMENT           14 with label "T3D2   R" and with nodes:
+          3          6
+  is expanded into a "C3D8I BR" element with topology:
+        108        216        217        109        111        219        218        110          0          0
+          0
+
+ ELEMENT           15 with label "T3D2   R" and with nodes:
+          3          8
+  is expanded into a "C3D8I BR" element with topology:
+        117        288        289        118        120        291        290        119          0          0
+          0
+
+ ELEMENT           16 with label "T3D2   R" and with nodes:
+          4          7
+  is expanded into a "C3D8I BR" element with topology:
+        144        261        262        145        147        264        263        146          0          0
+          0
+

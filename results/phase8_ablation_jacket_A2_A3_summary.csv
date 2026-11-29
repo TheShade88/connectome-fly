@@ -1,0 +1,81 @@
+struct,arm,proposals,start,start_idx,final_idx,final_mass,final_feasible,gap_pct,hit_1pct_at_iter,infeasible_ever_held,success
+jacket,A2 surrogate,guided,0,"[7, 7, 7, 7, 7, 7, 7]","[4, 2, 6, 4, 3, 2, 0]",349.799,True,3.11,,False,False
+jacket,A2 surrogate,guided,1,"[5, 5, 7, 7, 7, 7, 7]","[4, 2, 7, 4, 3, 2, 6]",378.158,True,11.47,,False,False
+jacket,A2 surrogate,guided,2,"[6, 4, 5, 7, 6, 5, 4]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,27,False,True
+jacket,A2 surrogate,guided,3,"[7, 5, 4, 6, 7, 4, 6]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,18,False,True
+jacket,A2 surrogate,guided,4,"[7, 7, 1, 4, 5, 4, 2]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,16,False,True
+jacket,A2 surrogate,guided,5,"[7, 5, 3, 7, 7, 7, 6]","[4, 2, 0, 4, 3, 2, 6]",363.634,True,7.19,,False,False
+jacket,A2 surrogate,guided,6,"[6, 4, 0, 7, 4, 2, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,31,False,True
+jacket,A2 surrogate,guided,7,"[6, 5, 4, 4, 6, 3, 7]","[4, 2, 0, 4, 3, 2, 6]",363.634,True,7.19,,False,False
+jacket,A2 surrogate,guided,8,"[4, 4, 5, 6, 6, 4, 0]","[4, 2, 6, 4, 3, 2, 0]",349.799,True,3.11,,False,False
+jacket,A2 surrogate,guided,9,"[7, 7, 3, 7, 7, 2, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,22,False,True
+jacket,A2 surrogate,guided,10,"[6, 2, 0, 6, 4, 3, 6]","[4, 2, 0, 4, 3, 2, 6]",363.634,True,7.19,,False,False
+jacket,A2 surrogate,guided,11,"[7, 7, 3, 6, 5, 7, 7]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,33,False,True
+jacket,A2 surrogate,guided,12,"[6, 4, 3, 5, 4, 5, 7]","[4, 2, 0, 4, 3, 2, 7]",372.82,True,9.9,,False,False
+jacket,A2 surrogate,guided,13,"[5, 4, 3, 5, 6, 7, 6]","[4, 2, 0, 4, 3, 2, 4]",349.487,True,3.02,,False,False
+jacket,A2 surrogate,guided,14,"[7, 2, 4, 4, 4, 6, 2]","[6, 1, 0, 4, 3, 5, 0]",519.808,True,53.22,,False,False
+jacket,A2 surrogate,guided,15,"[6, 5, 5, 6, 6, 6, 5]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,16,False,True
+jacket,A2 surrogate,guided,16,"[4, 4, 7, 6, 3, 3, 2]","[4, 2, 7, 4, 3, 2, 0]",353.774,True,4.28,,False,False
+jacket,A2 surrogate,guided,17,"[6, 7, 6, 6, 5, 2, 6]","[4, 2, 0, 4, 3, 2, 4]",349.487,True,3.02,,False,False
+jacket,A2 surrogate,guided,18,"[7, 4, 6, 6, 5, 3, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,32,False,True
+jacket,A2 surrogate,guided,19,"[7, 2, 5, 6, 7, 2, 5]","[4, 2, 5, 4, 3, 2, 6]",371.101,True,9.39,,False,False
+jacket,A2 surrogate,blind,0,"[7, 7, 7, 7, 7, 7, 7]","[4, 3, 7, 4, 3, 3, 7]",414.822,True,22.28,,False,False
+jacket,A2 surrogate,blind,1,"[5, 5, 7, 7, 7, 7, 7]","[6, 1, 7, 4, 3, 7, 7]",587.315,True,73.12,,False,False
+jacket,A2 surrogate,blind,2,"[6, 4, 5, 7, 6, 5, 4]","[4, 2, 7, 4, 3, 2, 6]",378.158,True,11.47,,False,False
+jacket,A2 surrogate,blind,3,"[7, 5, 4, 6, 7, 4, 6]","[4, 2, 6, 4, 3, 3, 6]",378.403,True,11.54,,False,False
+jacket,A2 surrogate,blind,4,"[7, 7, 1, 4, 5, 4, 2]","[6, 6, 0, 4, 3, 2, 0]",683.381,True,101.44,,False,False
+jacket,A2 surrogate,blind,5,"[7, 5, 3, 7, 7, 7, 6]","[6, 2, 0, 4, 6, 2, 7]",580.239,True,71.04,,False,False
+jacket,A2 surrogate,blind,6,"[6, 4, 0, 7, 4, 2, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,40,False,True
+jacket,A2 surrogate,blind,7,"[6, 5, 4, 4, 6, 3, 7]","[4, 2, 7, 4, 3, 2, 7]",387.343,True,14.18,,False,False
+jacket,A2 surrogate,blind,8,"[4, 4, 5, 6, 6, 4, 0]","[4, 4, 7, 4, 3, 2, 0]",411.259,True,21.23,,False,False
+jacket,A2 surrogate,blind,9,"[7, 7, 3, 7, 7, 2, 0]","[4, 3, 0, 4, 3, 2, 0]",362.51,True,6.86,,False,False
+jacket,A2 surrogate,blind,10,"[6, 2, 0, 6, 4, 3, 6]","[4, 2, 0, 4, 3, 2, 7]",372.82,True,9.9,,False,False
+jacket,A2 surrogate,blind,11,"[7, 7, 3, 6, 5, 7, 7]","[4, 2, 7, 5, 3, 7, 7]",435.497,True,28.37,,False,False
+jacket,A2 surrogate,blind,12,"[6, 4, 3, 5, 4, 5, 7]","[5, 1, 0, 4, 3, 7, 7]",464.564,True,36.94,,False,False
+jacket,A2 surrogate,blind,13,"[5, 4, 3, 5, 6, 7, 6]","[5, 1, 0, 4, 3, 7, 7]",464.564,True,36.94,,False,False
+jacket,A2 surrogate,blind,14,"[7, 2, 4, 4, 4, 6, 2]","[4, 1, 5, 4, 3, 7, 0]",364.278,True,7.38,,False,False
+jacket,A2 surrogate,blind,15,"[6, 5, 5, 6, 6, 6, 5]","[4, 5, 7, 4, 4, 2, 7]",491.947,True,45.01,,False,False
+jacket,A2 surrogate,blind,16,"[4, 4, 7, 6, 3, 3, 2]","[4, 2, 7, 4, 3, 2, 0]",353.774,True,4.28,,False,False
+jacket,A2 surrogate,blind,17,"[6, 7, 6, 6, 5, 2, 6]","[4, 4, 7, 4, 3, 2, 3]",418.198,True,23.27,,False,False
+jacket,A2 surrogate,blind,18,"[7, 4, 6, 6, 5, 3, 0]","[4, 2, 7, 4, 3, 2, 0]",353.774,True,4.28,,False,False
+jacket,A2 surrogate,blind,19,"[7, 2, 5, 6, 7, 2, 5]","[4, 2, 7, 4, 3, 2, 7]",387.343,True,14.18,,False,False
+jacket,A3 noisy surrogate,guided,0,"[7, 7, 7, 7, 7, 7, 7]","[4, 2, 0, 5, 3, 2, 1]",352.953,True,4.04,74,False,False
+jacket,A3 noisy surrogate,guided,1,"[5, 5, 7, 7, 7, 7, 7]","[4, 2, 6, 4, 3, 2, 3]",356.738,True,5.16,,False,False
+jacket,A3 noisy surrogate,guided,2,"[6, 4, 5, 7, 6, 5, 4]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,45,False,True
+jacket,A3 noisy surrogate,guided,3,"[7, 5, 4, 6, 7, 4, 6]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,18,False,True
+jacket,A3 noisy surrogate,guided,4,"[7, 7, 1, 4, 5, 4, 2]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,21,False,True
+jacket,A3 noisy surrogate,guided,5,"[7, 5, 3, 7, 7, 7, 6]","[4, 1, 0, 4, 3, 7, 0]",356.811,True,5.18,,False,False
+jacket,A3 noisy surrogate,guided,6,"[6, 4, 0, 7, 4, 2, 0]","[4, 2, 0, 4, 4, 2, 0]",343.979,True,1.39,33,False,False
+jacket,A3 noisy surrogate,guided,7,"[6, 5, 4, 4, 6, 3, 7]","[4, 2, 0, 5, 3, 2, 0]",351.485,True,3.61,50,False,False
+jacket,A3 noisy surrogate,guided,8,"[4, 4, 5, 6, 6, 4, 0]","[4, 2, 0, 4, 3, 3, 0]",343.47,True,1.24,24,False,False
+jacket,A3 noisy surrogate,guided,9,"[7, 7, 3, 7, 7, 2, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,23,False,True
+jacket,A3 noisy surrogate,guided,10,"[6, 2, 0, 6, 4, 3, 6]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,50,False,True
+jacket,A3 noisy surrogate,guided,11,"[7, 7, 3, 6, 5, 7, 7]","[4, 2, 0, 4, 3, 2, 3]",346.189,True,2.05,,False,False
+jacket,A3 noisy surrogate,guided,12,"[6, 4, 3, 5, 4, 5, 7]","[4, 2, 0, 4, 3, 2, 4]",349.487,True,3.02,,False,False
+jacket,A3 noisy surrogate,guided,13,"[5, 4, 3, 5, 6, 7, 6]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,29,False,True
+jacket,A3 noisy surrogate,guided,14,"[7, 2, 4, 4, 4, 6, 2]","[6, 1, 0, 4, 3, 5, 0]",519.808,True,53.22,,False,False
+jacket,A3 noisy surrogate,guided,15,"[6, 5, 5, 6, 6, 6, 5]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,26,False,True
+jacket,A3 noisy surrogate,guided,16,"[4, 4, 7, 6, 3, 3, 2]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,42,False,True
+jacket,A3 noisy surrogate,guided,17,"[6, 7, 6, 6, 5, 2, 6]","[4, 2, 0, 4, 4, 2, 0]",343.979,True,1.39,20,False,False
+jacket,A3 noisy surrogate,guided,18,"[7, 4, 6, 6, 5, 3, 0]","[4, 2, 0, 4, 3, 2, 0]",339.25,True,0.0,20,False,True
+jacket,A3 noisy surrogate,guided,19,"[7, 2, 5, 6, 7, 2, 5]","[4, 3, 0, 4, 3, 2, 0]",362.51,True,6.86,30,False,False
+jacket,A3 noisy surrogate,blind,0,"[7, 7, 7, 7, 7, 7, 7]","[4, 5, 6, 6, 4, 3, 7]",516.838,True,52.35,,False,False
+jacket,A3 noisy surrogate,blind,1,"[5, 5, 7, 7, 7, 7, 7]","[4, 2, 7, 6, 6, 6, 7]",461.981,True,36.18,,False,False
+jacket,A3 noisy surrogate,blind,2,"[6, 4, 5, 7, 6, 5, 4]","[6, 2, 7, 4, 6, 4, 3]",576.277,True,69.87,,False,False
+jacket,A3 noisy surrogate,blind,3,"[7, 5, 4, 6, 7, 4, 6]","[5, 2, 3, 6, 4, 4, 5]",471.214,True,38.9,,False,False
+jacket,A3 noisy surrogate,blind,4,"[7, 7, 1, 4, 5, 4, 2]","[6, 5, 0, 5, 3, 2, 0]",633.771,True,86.82,,False,False
+jacket,A3 noisy surrogate,blind,5,"[7, 5, 3, 7, 7, 7, 6]","[5, 7, 7, 6, 5, 6, 6]",761.466,True,124.46,,False,False
+jacket,A3 noisy surrogate,blind,6,"[6, 4, 0, 7, 4, 2, 0]","[4, 2, 0, 4, 4, 2, 1]",345.447,True,1.83,,False,False
+jacket,A3 noisy surrogate,blind,7,"[6, 5, 4, 4, 6, 3, 7]","[6, 6, 7, 4, 3, 2, 7]",731.475,True,115.62,,False,False
+jacket,A3 noisy surrogate,blind,8,"[4, 4, 5, 6, 6, 4, 0]","[4, 6, 7, 4, 4, 2, 0]",520.222,True,53.35,,False,False
+jacket,A3 noisy surrogate,blind,9,"[7, 7, 3, 7, 7, 2, 0]","[6, 5, 1, 4, 3, 2, 1]",623.64,True,83.83,,False,False
+jacket,A3 noisy surrogate,blind,10,"[6, 2, 0, 6, 4, 3, 6]","[5, 2, 0, 4, 4, 2, 6]",442.545,True,30.45,,False,False
+jacket,A3 noisy surrogate,blind,11,"[7, 7, 3, 6, 5, 7, 7]","[6, 4, 3, 5, 3, 7, 6]",654.686,True,92.98,,False,False
+jacket,A3 noisy surrogate,blind,12,"[6, 4, 3, 5, 4, 5, 7]","[6, 2, 5, 4, 3, 2, 5]",546.388,True,61.06,,False,False
+jacket,A3 noisy surrogate,blind,13,"[5, 4, 3, 5, 6, 7, 6]","[5, 1, 0, 4, 4, 7, 5]",452.982,True,33.53,,False,False
+jacket,A3 noisy surrogate,blind,14,"[7, 2, 4, 4, 4, 6, 2]","[4, 1, 0, 6, 3, 7, 0]",381.456,True,12.44,,False,False
+jacket,A3 noisy surrogate,blind,15,"[6, 5, 5, 6, 6, 6, 5]","[5, 2, 2, 4, 7, 3, 6]",481.68,True,41.98,,False,False
+jacket,A3 noisy surrogate,blind,16,"[4, 4, 7, 6, 3, 3, 2]","[4, 2, 6, 5, 3, 4, 0]",370.18,True,9.12,,False,False
+jacket,A3 noisy surrogate,blind,17,"[6, 7, 6, 6, 5, 2, 6]","[4, 2, 7, 4, 6, 2, 7]",412.351,True,21.55,,False,False
+jacket,A3 noisy surrogate,blind,18,"[7, 4, 6, 6, 5, 3, 0]","[4, 2, 6, 4, 4, 2, 0]",354.528,True,4.5,,False,False
+jacket,A3 noisy surrogate,blind,19,"[7, 2, 5, 6, 7, 2, 5]","[4, 2, 5, 4, 3, 2, 7]",380.287,True,12.1,,False,False

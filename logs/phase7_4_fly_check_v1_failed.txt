@@ -1,0 +1,6 @@
+﻿balance   balanced                 [959 973 945 952 952]  vs  unbalanced               [959 974 968 949 963]  -> diff mean   -6.4 Hz (min -23, max +3), 1/5 seeds favour 'balanced'
+rejection passing                  [959 974 968 949 963]  vs  failing (bay 3 at 1.02)  [0 0 0 0 0]  -> diff mean +962.6 Hz (min +949, max +974), 5/5 seeds favour 'passing'
+step      bay 2 one step lighter   [950 978 967 952 959]  vs  best-known               [959 974 968 949 963]  -> diff mean   -1.4 Hz (min -9, max +4), 2/5 seeds favour 'bay 2 one step lighter'
+
+80 real pokes, 6.0 min
+CHECK: FAIL

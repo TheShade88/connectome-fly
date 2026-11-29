@@ -1,0 +1,81 @@
+struct,arm,proposals,start,start_idx,final_idx,final_mass,final_feasible,gap_pct,hit_1pct_at_iter,infeasible_ever_held,success
+truss,M2 male surrogate,guided,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,14,False,True
+truss,M2 male surrogate,guided,1,"[7, 7, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,16,False,True
+truss,M2 male surrogate,guided,2,"[5, 7, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M2 male surrogate,guided,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,13,False,True
+truss,M2 male surrogate,guided,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,28,False,True
+truss,M2 male surrogate,guided,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M2 male surrogate,guided,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,37,False,True
+truss,M2 male surrogate,guided,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,20,False,True
+truss,M2 male surrogate,guided,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False,False
+truss,M2 male surrogate,guided,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,24,False,True
+truss,M2 male surrogate,guided,10,"[2, 7, 5, 5]","[1, 4, 1, 6]",279.864,True,188.67,,False,False
+truss,M2 male surrogate,guided,11,"[5, 3, 2, 6]","[2, 3, 1, 2]",96.95,True,0.0,11,False,True
+truss,M2 male surrogate,guided,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,7,False,True
+truss,M2 male surrogate,guided,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,16,False,True
+truss,M2 male surrogate,guided,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,6,False,True
+truss,M2 male surrogate,guided,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M2 male surrogate,guided,16,"[3, 6, 5, 7]","[1, 5, 1, 5]",227.586,True,134.75,,False,False
+truss,M2 male surrogate,guided,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,14,False,True
+truss,M2 male surrogate,guided,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M2 male surrogate,guided,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,10,True,True
+truss,M2 male surrogate,blind,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,61,False,True
+truss,M2 male surrogate,blind,1,"[7, 7, 7, 7]","[4, 2, 7, 5]",356.169,True,267.38,,False,False
+truss,M2 male surrogate,blind,2,"[5, 7, 6, 4]","[2, 5, 5, 2]",183.143,True,88.9,,False,False
+truss,M2 male surrogate,blind,3,"[4, 4, 7, 7]","[2, 3, 2, 2]",103.544,True,6.8,,False,False
+truss,M2 male surrogate,blind,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,67,False,True
+truss,M2 male surrogate,blind,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,43,False,True
+truss,M2 male surrogate,blind,6,"[7, 6, 6, 4]","[2, 3, 1, 3]",118.931,True,22.67,,False,False
+truss,M2 male surrogate,blind,7,"[2, 4, 6, 3]","[2, 3, 2, 2]",103.544,True,6.8,,False,False
+truss,M2 male surrogate,blind,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False,False
+truss,M2 male surrogate,blind,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,53,False,True
+truss,M2 male surrogate,blind,10,"[2, 7, 5, 5]","[1, 5, 1, 5]",227.586,True,134.75,,False,False
+truss,M2 male surrogate,blind,11,"[5, 3, 2, 6]","[6, 3, 1, 2]",159.122,True,64.13,,False,False
+truss,M2 male surrogate,blind,12,"[2, 7, 4, 2]","[2, 3, 2, 2]",103.544,True,6.8,,False,False
+truss,M2 male surrogate,blind,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,63,False,True
+truss,M2 male surrogate,blind,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,32,False,True
+truss,M2 male surrogate,blind,15,"[7, 6, 4, 7]","[5, 3, 0, 4]",185.636,True,91.48,,False,False
+truss,M2 male surrogate,blind,16,"[3, 6, 5, 7]","[2, 3, 2, 6]",279.393,True,188.18,,False,False
+truss,M2 male surrogate,blind,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,71,False,True
+truss,M2 male surrogate,blind,18,"[5, 7, 3, 7]","[1, 4, 1, 6]",279.864,True,188.67,,False,False
+truss,M2 male surrogate,blind,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,67,False,True
+truss,M3 male noisy surrogate,guided,0,"[6, 6, 6, 6]","[5, 2, 6, 5]",322.022,True,232.15,,False,False
+truss,M3 male noisy surrogate,guided,1,"[7, 7, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,20,False,True
+truss,M3 male noisy surrogate,guided,2,"[5, 7, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,13,False,True
+truss,M3 male noisy surrogate,guided,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,45,False,True
+truss,M3 male noisy surrogate,guided,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,42,False,True
+truss,M3 male noisy surrogate,guided,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,23,False,True
+truss,M3 male noisy surrogate,guided,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,41,False,True
+truss,M3 male noisy surrogate,guided,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,20,False,True
+truss,M3 male noisy surrogate,guided,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False,False
+truss,M3 male noisy surrogate,guided,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,30,False,True
+truss,M3 male noisy surrogate,guided,10,"[2, 7, 5, 5]","[1, 5, 1, 5]",227.586,True,134.75,,False,False
+truss,M3 male noisy surrogate,guided,11,"[5, 3, 2, 6]","[5, 3, 0, 4]",185.636,True,91.48,,False,False
+truss,M3 male noisy surrogate,guided,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,7,False,True
+truss,M3 male noisy surrogate,guided,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,23,False,True
+truss,M3 male noisy surrogate,guided,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,6,False,True
+truss,M3 male noisy surrogate,guided,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M3 male noisy surrogate,guided,16,"[3, 6, 5, 7]","[1, 5, 1, 5]",227.586,True,134.75,,False,False
+truss,M3 male noisy surrogate,guided,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,15,False,True
+truss,M3 male noisy surrogate,guided,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False,True
+truss,M3 male noisy surrogate,guided,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,21,True,True
+truss,M3 male noisy surrogate,blind,0,"[6, 6, 6, 6]","[2, 3, 5, 4]",209.422,True,116.01,,False,False
+truss,M3 male noisy surrogate,blind,1,"[7, 7, 7, 7]","[6, 2, 7, 3]",314.631,True,224.53,,False,False
+truss,M3 male noisy surrogate,blind,2,"[5, 7, 6, 4]","[2, 5, 1, 2]",126.623,True,30.61,,False,False
+truss,M3 male noisy surrogate,blind,3,"[4, 4, 7, 7]","[2, 3, 3, 3]",135.887,True,40.16,,False,False
+truss,M3 male noisy surrogate,blind,4,"[6, 7, 7, 4]","[7, 3, 1, 2]",197.979,True,104.21,,False,False
+truss,M3 male noisy surrogate,blind,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,44,False,True
+truss,M3 male noisy surrogate,blind,6,"[7, 6, 6, 4]","[2, 3, 1, 3]",118.931,True,22.67,,False,False
+truss,M3 male noisy surrogate,blind,7,"[2, 4, 6, 3]","[2, 5, 6, 2]",216.113,True,122.91,,False,False
+truss,M3 male noisy surrogate,blind,8,"[7, 2, 7, 4]","[5, 2, 5, 7]",468.897,True,383.65,,False,False
+truss,M3 male noisy surrogate,blind,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,60,False,True
+truss,M3 male noisy surrogate,blind,10,"[2, 7, 5, 5]","[2, 3, 2, 2]",103.544,True,6.8,,False,False
+truss,M3 male noisy surrogate,blind,11,"[5, 3, 2, 6]","[5, 3, 0, 4]",185.636,True,91.48,,False,False
+truss,M3 male noisy surrogate,blind,12,"[2, 7, 4, 2]","[2, 5, 1, 2]",126.623,True,30.61,,False,False
+truss,M3 male noisy surrogate,blind,13,"[7, 3, 6, 2]","[6, 3, 0, 4]",210.364,True,116.98,,False,False
+truss,M3 male noisy surrogate,blind,14,"[2, 5, 2, 4]","[3, 3, 1, 3]",126.702,True,30.69,,False,False
+truss,M3 male noisy surrogate,blind,15,"[7, 6, 4, 7]","[2, 3, 3, 3]",135.887,True,40.16,,False,False
+truss,M3 male noisy surrogate,blind,16,"[3, 6, 5, 7]","[1, 4, 3, 7]",406.725,True,319.52,,False,False
+truss,M3 male noisy surrogate,blind,17,"[6, 4, 2, 5]","[2, 5, 1, 2]",126.623,True,30.61,,False,False
+truss,M3 male noisy surrogate,blind,18,"[5, 7, 3, 7]","[1, 4, 1, 6]",279.864,True,188.67,,False,False
+truss,M3 male noisy surrogate,blind,19,"[5, 6, 7, 5]","[3, 3, 5, 2]",161.241,True,66.31,,False,False

@@ -1,0 +1,31 @@
+﻿CalculiX: C:\Program Files (x86)\PrePoMax v2.6.2 dev\Solver\ccx_dynamic.exe
+
+        design  mass ccx  mass ref  max dF vs numpy  max dU_g vs ref  F(S) vs F(u)  t [s]  verdict
+  [6, 6, 6, 6]   478.861   478.861         3.06e-07         3.73e-05      1.65e-06   0.16  PASS
+  [4, 4, 4, 4]   217.664   217.664         5.99e-08         5.81e-06      7.57e-07   0.07  PASS
+  [2, 3, 1, 2]    96.950    96.950         1.32e-07         3.75e-06      1.16e-06   0.07  PASS
+  [3, 3, 2, 2]   111.315   111.315         4.44e-07         8.13e-06      1.09e-06   0.07  PASS
+  [2, 2, 2, 2]    95.772    95.772         3.20e-07         2.39e-06      3.33e-06   0.09  PASS
+
+[4,4,4,4] member forces, CalculiX vs reference_values.txt:
+ 0 n0-n1 grp0  ccx    25547.915 N  ref    25547.916 N  rel 3.91e-08
+ 1 n1-n2 grp0  ccx    44708.855 N  ref    44708.853 N  rel 4.47e-08
+ 2 n2-n3 grp0  ccx    25547.915 N  ref    25547.916 N  rel 3.91e-08
+ 3 n4-n5 grp1  ccx   -24452.085 N  ref   -24452.084 N  rel 4.09e-08
+ 4 n5-n6 grp1  ccx   -55291.150 N  ref   -55291.147 N  rel 5.43e-08
+ 5 n6-n7 grp1  ccx   -24452.085 N  ref   -24452.084 N  rel 4.09e-08
+ 6 n0-n4 grp2  ccx   -24452.085 N  ref   -24452.084 N  rel 4.09e-08
+ 7 n1-n5 grp2  ccx    20256.770 N  ref    20256.769 N  rel 4.94e-08
+ 8 n2-n6 grp2  ccx    20256.770 N  ref    20256.769 N  rel 4.94e-08
+ 9 n3-n7 grp2  ccx   -24452.085 N  ref   -24452.084 N  rel 4.09e-08
+10 n0-n5 grp3  ccx   -36130.210 N  ref   -36130.210 N  rel 2.01e-16
+11 n1-n4 grp3  ccx    34580.470 N  ref    34580.469 N  rel 2.89e-08
+12 n1-n6 grp3  ccx     7482.811 N  ref     7482.811 N  rel 1.22e-16
+13 n2-n5 grp3  ccx     7482.811 N  ref     7482.811 N  rel 1.22e-16
+14 n2-n7 grp3  ccx    34580.470 N  ref    34580.469 N  rel 2.89e-08
+15 n3-n6 grp3  ccx   -36130.210 N  ref   -36130.210 N  rel 2.01e-16
+
+max rel force error vs reference: 5.43e-08
+wall time per ccx solve: mean 0.091 s, max 0.159 s (numpy: ~0.81 ms)
+
+GATE: PASS

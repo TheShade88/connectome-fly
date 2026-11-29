@@ -1,0 +1,31 @@
+﻿W: 139,248 neurons, 2,700,429 edges
+
+intact: edges into MN9-R 91
+  sugar 0                  MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 40                 MN9-R [72 59 70]  mean   67.0 Hz
+  sugar 80                 MN9-R [126 126 123]  mean  125.0 Hz
+  sugar 150                MN9-R [155 151 148]  mean  151.3 Hz
+  sugar 150 + bitter 150   MN9-R [22 14 19]  mean   18.3 Hz
+
+shuffle 1: edges 2,692,686 (merged duplicates 7,743); out-degree identical: False; in-degree max |diff| 361 (only from merged duplicates); edges into MN9-R before/after: 91/91
+  sugar 0                  MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 40                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 80                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150                MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150 + bitter 150   MN9-R [0 0 0]  mean    0.0 Hz
+
+shuffle 2: edges 2,692,735 (merged duplicates 7,694); out-degree identical: False; in-degree max |diff| 342 (only from merged duplicates); edges into MN9-R before/after: 91/91
+  sugar 0                  MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 40                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 80                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150                MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150 + bitter 150   MN9-R [0 0 0]  mean    0.0 Hz
+
+shuffle 3: edges 2,692,594 (merged duplicates 7,835); out-degree identical: False; in-degree max |diff| 355 (only from merged duplicates); edges into MN9-R before/after: 91/91
+  sugar 0                  MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 40                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 80                 MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150                MN9-R [0 0 0]  mean    0.0 Hz
+  sugar 150 + bitter 150   MN9-R [0 0 0]  mean    0.0 Hz
+
+11.3 min

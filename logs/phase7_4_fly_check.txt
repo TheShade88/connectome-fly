@@ -1,0 +1,7 @@
+﻿balance   balanced                 [812 721 763 763 784]  vs  unbalanced               [777 774 782 758 773]  -> diff mean   -4.2 Hz (min -53, max +35), 3/5 seeds favour 'balanced'
+rejection passing                  [777 774 782 758 773]  vs  failing (bay 3 at 1.02)  [0 0 0 0 0]  -> diff mean +772.8 Hz (min +758, max +782), 5/5 seeds favour 'passing'
+step      bay 2 one step lighter   [781 786 800 767 776]  vs  best-known               [777 774 782 758 773]  -> diff mean   +9.2 Hz (min +3, max +18), 5/5 seeds favour 'bay 2 one step lighter'
+step_low  mud braces one step lighter [790 782 785 780 780]  vs  best-known               [777 774 782 758 773]  -> diff mean  +10.6 Hz (min +3, max +22), 5/5 seeds favour 'mud braces one step lighter'
+
+85 real pokes, 6.3 min
+CHECK: PASS

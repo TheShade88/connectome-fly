@@ -1,0 +1,52 @@
+# House style for matplotlib, R0, 2026-11-20.  Use: plt.style.use("path/to/house.mplstyle")
+# Colours: my result in sea, comparisons in grey, the one rival or failure in signal.
+# Direct-label line ends; only add a legend when there are more than four series.
+
+font.family        : sans-serif
+font.sans-serif    : IBM Plex Sans, Segoe UI, Arial, DejaVu Sans
+font.size          : 9.5
+text.color         : 14211F
+
+figure.facecolor   : FBFCFB
+figure.figsize     : 9, 5.4
+figure.dpi         : 100
+savefig.dpi        : 200
+savefig.facecolor  : FBFCFB
+savefig.bbox       : tight
+savefig.pad_inches : 0.25
+
+axes.facecolor     : FBFCFB
+axes.edgecolor     : B6C3C0
+axes.linewidth     : 0.8
+axes.labelcolor    : 56625F
+axes.labelsize     : 9.5
+axes.titlesize     : 9.5
+axes.titlelocation : left
+axes.titlecolor    : 56625F
+axes.spines.top    : False
+axes.spines.right  : False
+axes.grid          : True
+axes.grid.axis     : y
+axes.axisbelow     : True
+axes.prop_cycle    : cycler('color', ['00897B', '7D8986', 'D9540F', '2F6FD0', 'B88500'])
+axes.formatter.use_mathtext : False
+
+grid.color         : E6EBEA
+grid.linewidth     : 0.6
+
+xtick.color        : 56625F
+ytick.color        : 56625F
+xtick.labelsize    : 9
+ytick.labelsize    : 9
+xtick.major.size   : 3
+ytick.major.size   : 0
+ytick.major.pad    : 6
+
+lines.linewidth    : 2
+lines.markersize   : 6
+lines.solid_capstyle : round
+
+legend.frameon     : False
+legend.fontsize    : 9
+
+image.cmap         : cividis

@@ -1,0 +1,121 @@
+struct,arm,proposals,start,start_idx,final_idx,final_mass,final_feasible,gap_pct,hit_1pct_at_iter,infeasible_ever_held
+truss,A2 surrogate,guided,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,14,False
+truss,A2 surrogate,guided,1,"[7, 7, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,16,False
+truss,A2 surrogate,guided,2,"[5, 7, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A2 surrogate,guided,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,True
+truss,A2 surrogate,guided,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,28,False
+truss,A2 surrogate,guided,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A2 surrogate,guided,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,37,False
+truss,A2 surrogate,guided,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,20,False
+truss,A2 surrogate,guided,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False
+truss,A2 surrogate,guided,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,24,False
+truss,A2 surrogate,guided,10,"[2, 7, 5, 5]","[1, 5, 1, 5]",227.586,True,134.75,,False
+truss,A2 surrogate,guided,11,"[5, 3, 2, 6]","[2, 3, 1, 2]",96.95,True,0.0,11,False
+truss,A2 surrogate,guided,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,7,False
+truss,A2 surrogate,guided,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,17,False
+truss,A2 surrogate,guided,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,6,False
+truss,A2 surrogate,guided,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A2 surrogate,guided,16,"[3, 6, 5, 7]","[1, 5, 1, 5]",227.586,True,134.75,,False
+truss,A2 surrogate,guided,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,14,False
+truss,A2 surrogate,guided,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A2 surrogate,guided,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,12,True
+truss,A2 surrogate,blind,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,57,False
+truss,A2 surrogate,blind,1,"[7, 7, 7, 7]","[7, 2, 5, 4]",302.68,True,212.2,,False
+truss,A2 surrogate,blind,2,"[5, 7, 6, 4]","[2, 3, 1, 3]",118.931,True,22.67,,False
+truss,A2 surrogate,blind,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,57,False
+truss,A2 surrogate,blind,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,78,False
+truss,A2 surrogate,blind,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,44,False
+truss,A2 surrogate,blind,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,58,False
+truss,A2 surrogate,blind,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,74,False
+truss,A2 surrogate,blind,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False
+truss,A2 surrogate,blind,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,53,False
+truss,A2 surrogate,blind,10,"[2, 7, 5, 5]","[1, 5, 1, 5]",227.586,True,134.75,,False
+truss,A2 surrogate,blind,11,"[5, 3, 2, 6]","[2, 3, 1, 2]",96.95,True,0.0,59,False
+truss,A2 surrogate,blind,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,37,False
+truss,A2 surrogate,blind,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,44,False
+truss,A2 surrogate,blind,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,32,False
+truss,A2 surrogate,blind,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,75,False
+truss,A2 surrogate,blind,16,"[3, 6, 5, 7]","[2, 3, 1, 3]",118.931,True,22.67,,False
+truss,A2 surrogate,blind,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,35,False
+truss,A2 surrogate,blind,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,54,False
+truss,A2 surrogate,blind,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,48,False
+truss,A3 noisy surrogate,guided,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,29,False
+truss,A3 noisy surrogate,guided,1,"[7, 7, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,20,False
+truss,A3 noisy surrogate,guided,2,"[5, 7, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A3 noisy surrogate,guided,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,13,False
+truss,A3 noisy surrogate,guided,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,28,False
+truss,A3 noisy surrogate,guided,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A3 noisy surrogate,guided,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,28,False
+truss,A3 noisy surrogate,guided,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,20,False
+truss,A3 noisy surrogate,guided,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False
+truss,A3 noisy surrogate,guided,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,20,True
+truss,A3 noisy surrogate,guided,10,"[2, 7, 5, 5]","[2, 3, 1, 2]",96.95,True,0.0,31,False
+truss,A3 noisy surrogate,guided,11,"[5, 3, 2, 6]","[2, 3, 1, 2]",96.95,True,0.0,21,False
+truss,A3 noisy surrogate,guided,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,7,False
+truss,A3 noisy surrogate,guided,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,16,False
+truss,A3 noisy surrogate,guided,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,6,False
+truss,A3 noisy surrogate,guided,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A3 noisy surrogate,guided,16,"[3, 6, 5, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A3 noisy surrogate,guided,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,21,False
+truss,A3 noisy surrogate,guided,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A3 noisy surrogate,guided,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,12,True
+truss,A3 noisy surrogate,blind,0,"[6, 6, 6, 6]","[5, 3, 3, 4]",207.302,True,113.82,,False
+truss,A3 noisy surrogate,blind,1,"[7, 7, 7, 7]","[7, 3, 1, 2]",197.979,True,104.21,,False
+truss,A3 noisy surrogate,blind,2,"[5, 7, 6, 4]","[2, 4, 1, 4]",164.912,True,70.1,,False
+truss,A3 noisy surrogate,blind,3,"[4, 4, 7, 7]","[5, 2, 7, 4]",323.875,True,234.06,,False
+truss,A3 noisy surrogate,blind,4,"[6, 7, 7, 4]","[2, 6, 1, 2]",151.35,True,56.11,,False
+truss,A3 noisy surrogate,blind,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,66,False
+truss,A3 noisy surrogate,blind,6,"[7, 6, 6, 4]","[3, 5, 5, 2]",190.914,True,96.92,,False
+truss,A3 noisy surrogate,blind,7,"[2, 4, 6, 3]","[3, 3, 1, 2]",104.721,True,8.02,,False
+truss,A3 noisy surrogate,blind,8,"[7, 2, 7, 4]","[3, 3, 6, 2]",194.211,True,100.32,,False
+truss,A3 noisy surrogate,blind,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,40,False
+truss,A3 noisy surrogate,blind,10,"[2, 7, 5, 5]","[3, 6, 4, 2]",192.092,True,98.14,,False
+truss,A3 noisy surrogate,blind,11,"[5, 3, 2, 6]","[2, 4, 1, 2]",108.96,True,12.39,,False
+truss,A3 noisy surrogate,blind,12,"[2, 7, 4, 2]","[2, 3, 2, 2]",103.544,True,6.8,,False
+truss,A3 noisy surrogate,blind,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,63,False
+truss,A3 noisy surrogate,blind,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,46,False
+truss,A3 noisy surrogate,blind,15,"[7, 6, 4, 7]","[2, 4, 2, 2]",115.554,True,19.19,,False
+truss,A3 noisy surrogate,blind,16,"[3, 6, 5, 7]","[2, 3, 2, 6]",279.393,True,188.18,,False
+truss,A3 noisy surrogate,blind,17,"[6, 4, 2, 5]","[2, 3, 2, 2]",103.544,True,6.8,,False
+truss,A3 noisy surrogate,blind,18,"[5, 7, 3, 7]","[3, 4, 1, 2]",116.732,True,20.4,,False
+truss,A3 noisy surrogate,blind,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,77,False
+truss,A4 linear,guided,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,14,False
+truss,A4 linear,guided,1,"[7, 7, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,16,False
+truss,A4 linear,guided,2,"[5, 7, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A4 linear,guided,3,"[4, 4, 7, 7]","[2, 3, 1, 2]",96.95,True,0.0,13,False
+truss,A4 linear,guided,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,28,False
+truss,A4 linear,guided,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A4 linear,guided,6,"[7, 6, 6, 4]","[2, 3, 1, 2]",96.95,True,0.0,37,False
+truss,A4 linear,guided,7,"[2, 4, 6, 3]","[2, 3, 1, 2]",96.95,True,0.0,20,False
+truss,A4 linear,guided,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False
+truss,A4 linear,guided,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,24,False
+truss,A4 linear,guided,10,"[2, 7, 5, 5]","[1, 4, 1, 6]",279.864,True,188.67,,False
+truss,A4 linear,guided,11,"[5, 3, 2, 6]","[2, 3, 1, 2]",96.95,True,0.0,11,False
+truss,A4 linear,guided,12,"[2, 7, 4, 2]","[2, 3, 1, 2]",96.95,True,0.0,7,False
+truss,A4 linear,guided,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,16,False
+truss,A4 linear,guided,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,6,False
+truss,A4 linear,guided,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A4 linear,guided,16,"[3, 6, 5, 7]","[1, 5, 1, 5]",227.586,True,134.75,,False
+truss,A4 linear,guided,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,14,False
+truss,A4 linear,guided,18,"[5, 7, 3, 7]","[2, 3, 1, 2]",96.95,True,0.0,12,False
+truss,A4 linear,guided,19,"[5, 6, 7, 5]","[2, 3, 1, 2]",96.95,True,0.0,19,False
+truss,A4 linear,blind,0,"[6, 6, 6, 6]","[2, 3, 1, 2]",96.95,True,0.0,61,False
+truss,A4 linear,blind,1,"[7, 7, 7, 7]","[7, 2, 5, 4]",302.68,True,212.2,,False
+truss,A4 linear,blind,2,"[5, 7, 6, 4]","[2, 3, 1, 3]",118.931,True,22.67,,False
+truss,A4 linear,blind,3,"[4, 4, 7, 7]","[2, 3, 2, 2]",103.544,True,6.8,,False
+truss,A4 linear,blind,4,"[6, 7, 7, 4]","[2, 3, 1, 2]",96.95,True,0.0,75,False
+truss,A4 linear,blind,5,"[3, 5, 7, 2]","[2, 3, 1, 2]",96.95,True,0.0,43,False
+truss,A4 linear,blind,6,"[7, 6, 6, 4]","[2, 3, 1, 3]",118.931,True,22.67,,False
+truss,A4 linear,blind,7,"[2, 4, 6, 3]","[2, 3, 2, 2]",103.544,True,6.8,,False
+truss,A4 linear,blind,8,"[7, 2, 7, 4]","[6, 2, 7, 3]",314.631,True,224.53,,False
+truss,A4 linear,blind,9,"[6, 3, 5, 2]","[2, 3, 1, 2]",96.95,True,0.0,53,False
+truss,A4 linear,blind,10,"[2, 7, 5, 5]","[1, 5, 1, 5]",227.586,True,134.75,,False
+truss,A4 linear,blind,11,"[5, 3, 2, 6]","[6, 3, 1, 2]",159.122,True,64.13,,False
+truss,A4 linear,blind,12,"[2, 7, 4, 2]","[2, 3, 2, 2]",103.544,True,6.8,,False
+truss,A4 linear,blind,13,"[7, 3, 6, 2]","[2, 3, 1, 2]",96.95,True,0.0,63,False
+truss,A4 linear,blind,14,"[2, 5, 2, 4]","[2, 3, 1, 2]",96.95,True,0.0,32,False
+truss,A4 linear,blind,15,"[7, 6, 4, 7]","[2, 3, 1, 2]",96.95,True,0.0,58,False
+truss,A4 linear,blind,16,"[3, 6, 5, 7]","[2, 3, 2, 6]",279.393,True,188.18,,False
+truss,A4 linear,blind,17,"[6, 4, 2, 5]","[2, 3, 1, 2]",96.95,True,0.0,71,False
+truss,A4 linear,blind,18,"[5, 7, 3, 7]","[1, 4, 1, 6]",279.864,True,188.67,,False
+truss,A4 linear,blind,19,"[5, 6, 7, 5]","[2, 3, 1, 3]",118.931,True,22.67,,False

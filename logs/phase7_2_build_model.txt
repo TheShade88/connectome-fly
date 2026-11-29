@@ -1,0 +1,53 @@
+﻿=== 7.1 geometry
+R_foot [8.485 8.485 8.485 8.485] (target 8.485), R_head [5.685 5.685 5.685 5.685] (target 5.685 = xi x R_foot)
+brace levels [-45.5  -24.67  -8.     5.33  16.  ] m, bay heights [20.83 16.67 13.33 10.67], ratios [0.8 0.8 0.8] (q = 0.8)
+nodes 2819, U1 elements 2874, members 125, joints 70
+  group 0 legs lower        12 members, lengths 4.50-20.85 m
+  group 1 legs upper         8 members, lengths 10.68-13.35 m
+  group 2 mud braces         4 members, lengths 11.73-11.73 m
+  group 3 X-braces bay 1    16 members, lengths 11.14-12.47 m
+  group 4 X-braces bay 2    16 members, lengths 9.23-10.20 m
+  group 5 X-braces bay 3    16 members, lengths 7.71-8.42 m
+  group 6 X-braces bay 4    16 members, lengths 6.52-7.04 m
+7.1 GATE: PASS
+
+=== 7.2 OC4-like sizing [5, 5, 7, 7, 7, 7, 7] -> [(1.3, 0.052), (1.3, 0.052), (0.74, 0.018), (0.74, 0.018), (0.74, 0.018), (0.74, 0.018), (0.74, 0.018)]
+designed jacket steel 676.1 t; wall time per solve [1.24 1.24 1.29] s (4 static steps)
+
+loads per step (factored):
+  LC1 operating 0deg     wave base shear  3.35 MN (char.) at phase   340 deg, tower wind 0.02 MN, thrust 1.08 MN | applied [  6.004  -0.    -14.719] MN, foot forces [  6.004   0.    -14.719] MN, residual 0.001 %
+  LC1 operating 45deg    wave base shear  3.31 MN (char.) at phase   340 deg, tower wind 0.02 MN, thrust 1.08 MN | applied [  4.207   4.207 -14.72 ] MN, foot forces [  4.207   4.207 -14.72 ] MN, residual 0.001 %
+  LC2 parked storm 0deg  wave base shear  6.73 MN (char.) at phase   350 deg, tower wind 0.30 MN, thrust 0.40 MN | applied [ 10.009  -0.    -14.759] MN, foot forces [ 10.009  -0.    -14.759] MN, residual 0.001 %
+  LC2 parked storm 45deg wave base shear  6.67 MN (char.) at phase   350 deg, tower wind 0.30 MN, thrust 0.40 MN | applied [  7.021   7.021 -14.763] MN, foot forces [  7.021   7.021 -14.763] MN, residual 0.001 %
+
+leg axial force in the bottom element (MN, + tension):
+  LC1 operating 0deg     leg0(+6,+6)  -18.04  leg1(-6,+6)  +11.13  leg2(-6,-6)  +10.67  leg3(+6,-6)  -18.49
+  LC1 operating 45deg    leg0(+6,+6)  -24.21  leg1(-6,+6)   -3.35  leg2(-6,-6)  +16.82  leg3(+6,-6)   -4.00
+  LC2 parked storm 0deg  leg0(+6,+6)  -20.62  leg1(-6,+6)  +13.24  leg2(-6,-6)  +13.24  leg3(+6,-6)  -20.62
+  LC2 parked storm 45deg leg0(+6,+6)  -27.56  leg1(-6,+6)   -3.67  leg2(-6,-6)  +20.14  leg3(+6,-6)   -3.67
+  LC2 0deg: leeward legs (x>0) mean -20.62 MN, windward legs (x<0) mean +13.24 MN -> leeward more compressed: OK
+
+X-brace max |N| by face, LC2 0deg (load along +x; faces normal to y should carry the shear):
+  face leg0-leg1 normal [0. 1.]: max |N|   4.13 MN
+  face leg1-leg2 normal [-1.  0.]: max |N|   0.63 MN
+  face leg2-leg3 normal [-0. -1.]: max |N|   4.13 MN
+  face leg3-leg0 normal [ 1. -0.]: max |N|   0.98 MN
+
+group utilisation (max over 4 steps; util = max(axial+bending, Euler)):
+  0 legs lower       (1.3, 0.052)  util 0.826  governed by stress in LC2 parked storm 45deg
+  1 legs upper       (1.3, 0.052)  util 0.280  governed by buckling in LC1 operating 45deg
+  2 mud braces       (0.74, 0.018)  util 0.230  governed by stress in LC2 parked storm 0deg
+  3 X-braces bay 1   (0.74, 0.018)  util 0.444  governed by buckling in LC2 parked storm 0deg
+  4 X-braces bay 2   (0.74, 0.018)  util 0.299  governed by stress in LC2 parked storm 45deg
+  5 X-braces bay 3   (0.74, 0.018)  util 0.196  governed by stress in LC2 parked storm 45deg
+  6 X-braces bay 4   (0.74, 0.018)  util 0.108  governed by stress in LC1 operating 45deg
+  max 0.826 -> feasible True
+
+catalogue extremes:
+  lightest [0]*7: mass   121.1 t, util max 1328.936, groups [2.87670e+02 1.70000e+00 8.20000e-01 1.32894e+03 1.13468e+03 2.33000e+00
+ 4.10000e-01]
+  heaviest [7]*7: mass  1074.4 t, util max  0.500, groups [0.5  0.14 0.13 0.42 0.31 0.17 0.06]
+
+7.2 GATE: PASS
+
+PrePoMax display twin (B32R, NOT the analysis): models\jacket_oc4\display_b32r\job.frd exit 0, 7.4 s

@@ -1,0 +1,38 @@
+﻿pipe D 1.0 m t 30 mm: A 0.09142 m2, I 1.076246e-02 m4, J 2.152492e-02 m4, L 10.0 m
+
+--- 4 x B32R elements
+Py  root SF[4] -1.00126e+06 vs 1.00000e+06 ( 0.13 %) | tip u[1] -1.44622e-02 vs -1.47485e-02 ( 1.94 %)  FAIL   all root SF [ 3.779e-07  1.000e+05  1.289e-07 -3.142e-07 -1.001e+06  3.021e-06]
+Pz  root SF[5] -1.00126e+06 vs 1.00000e+06 ( 0.13 %) | tip u[2] -1.44622e-02 vs -1.47485e-02 ( 1.94 %)  FAIL   all root SF [-1.000e+05 -1.199e-07  1.804e-08  2.253e-07  1.078e-06 -1.001e+06]
+Fx  root SF[2]  9.99960e+05 vs 1.00000e+06 ( 0.00 %) | tip u[0]  5.39655e-04 vs  5.20880e-04 ( 3.60 %)  FAIL   all root SF [ 6.572e-09  2.020e-09  1.000e+06  6.886e-11 -4.555e-09  5.005e-08]
+Tx  root SF[3]  9.99811e+04 vs 1.00000e+05 ( 0.02 %)  PASS   all root SF [ 9.593e-09  2.910e-08 -2.240e-09  9.998e+04 -2.073e-07  1.254e-07]
+Mz  root SF[4]  9.98194e+05 vs 1.00000e+06 ( 0.18 %) | tip u[1]  2.17388e-02 vs  2.21228e-02 ( 1.74 %)  FAIL   all root SF [-2.378e-07  2.425e-06 -1.325e-07  8.256e-08  9.982e+05 -2.007e-06]
+G   root SF[4] -3.78090e+05 vs 3.81154e+05 ( 0.80 %) | tip u[1] -4.10801e-03 vs -4.21609e-03 ( 2.56 %)  FAIL   all root SF [ 4.496e-08  7.623e+04  2.584e-08 -2.089e-07 -3.781e+05  3.394e-07]
+--- 8 x B32R elements
+uv : Traceback (most recent call last):
+At line:1 char:388
++ ... e\FEA fly"; uv run python scripts/phase7_beam_check.py *> logs/phase7 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<repo>\scripts\phase7_beam_check.py", line 89, in <module>
+    u, sf_root, sf_tip = run(name, n_el)
+                         ^^^^^^^^^^^^^^^
+  File "<repo>\scripts\phase7_beam_check.py", line 70, in run
+    raise RuntimeError(p.stdout[-1500:])
+RuntimeError: 
+************************************************************
+
+CalculiX Version 2.22, Copyright(C) 1998-2024 Guido Dhondt
+CalculiX comes with ABSOLUTELY NO WARRANTY. This is free
+software, and you are welcome to redistribute it under
+certain conditions, see gpl.htm
+
+************************************************************
+
+You are using an executable made on Sun Aug  4 19:44:24     2024
+ *ERROR in splitline: there should not
+        be more than 16 entries in a 
+        line; 
+1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+

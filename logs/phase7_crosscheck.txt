@@ -1,0 +1,39 @@
+=== OC4-like [5, 5, 7, 7, 7, 7, 7]
+  U1 vs numpy element section forces: max |dN| 0.019 % of max N, max |d|M|| 0.330 % of max M; numpy equilibrium residual 3.8e-10 %
+  U1 (ccx)                 groups [0.826 0.28  0.23  0.444 0.299 0.196 0.108]  max diff vs numpy   0.36 %    1.2 s
+  numpy frame              groups [0.827 0.28  0.229 0.443 0.299 0.196 0.108]  max diff vs numpy   0.00 %    0.7 s
+  B32R per2 (1437 el)      groups [0.803 0.268 0.504 0.646 0.415 0.314 0.271]  max diff vs numpy 151.07 %    7.0 s
+  B32R per8 (381 el)       groups [0.505 0.17  0.448 0.616 0.383 0.302 0.275]  max diff vs numpy 154.45 %    2.4 s
+  B32R 1/member (125 el)   groups [0.499 0.086 0.684 0.487 0.281 0.266 0.289]  max diff vs numpy 198.30 %    1.6 s
+=== all 3 [3, 3, 3, 3, 3, 3, 3]
+  U1 vs numpy element section forces: max |dN| 0.009 % of max N, max |d|M|| 0.134 % of max M; numpy equilibrium residual 4.1e-10 %
+  U1 (ccx)                 groups [1.309 0.521 0.33  1.436 0.835 0.587 0.16 ]  max diff vs numpy   0.18 %    1.2 s
+  numpy frame              groups [1.309 0.521 0.329 1.436 0.835 0.587 0.16 ]  max diff vs numpy   0.00 %    0.7 s
+  B32R per2 (1437 el)      groups [  1.268   0.498   1.838 297.049   1.453   1.251   1.344]  max diff vs numpy 20591.38 %    7.2 s
+  B32R per8 (381 el)       groups [  0.793   0.315   1.754 174.258   1.405   1.18    1.357]  max diff vs numpy 12038.18 %    2.7 s
+  B32R 1/member (125 el)   groups [7.8400e-01 1.5800e-01 3.3613e+02 1.8790e+00 1.1090e+00 1.0110e+00
+ 1.3760e+00]  max diff vs numpy 101970.93 %    1.5 s
+=== all 6 [6, 6, 6, 6, 6, 6, 6]
+  U1 vs numpy element section forces: max |dN| 0.023 % of max N, max |d|M|| 0.457 % of max M; numpy equilibrium residual 2.8e-10 %
+  U1 (ccx)                 groups [0.624 0.197 0.157 0.527 0.362 0.229 0.08 ]  max diff vs numpy   0.19 %    1.6 s
+  numpy frame              groups [0.624 0.197 0.156 0.527 0.362 0.229 0.08 ]  max diff vs numpy   0.00 %    0.7 s
+  B32R per2 (1437 el)      groups [0.611 0.19  0.685 0.985 0.535 0.419 0.393]  max diff vs numpy 393.73 %    7.0 s
+  B32R per8 (381 el)       groups [0.388 0.122 0.722 1.    0.533 0.4   0.396]  max diff vs numpy 397.47 %    2.4 s
+  B32R 1/member (125 el)   groups [0.388 0.061 1.097 0.77  0.449 0.346 0.405]  max diff vs numpy 600.98 %    1.7 s
+=== mixed [2, 3, 3, 4, 4, 3, 2]
+  U1 vs numpy element section forces: max |dN| 0.008 % of max N, max |d|M|| 0.152 % of max M; numpy equilibrium residual 8.8e-10 %
+  U1 (ccx)                 groups [1.795 0.523 0.481 1.031 0.627 0.609 0.209]  max diff vs numpy   0.12 %    1.2 s
+  numpy frame              groups [1.796 0.523 0.48  1.03  0.627 0.609 0.209]  max diff vs numpy   0.00 %    0.7 s
+  B32R per2 (1437 el)      groups [1.729 0.5   2.274 1.84  0.969 1.29  2.274]  max diff vs numpy 989.81 %    7.1 s
+  B32R per8 (381 el)       groups [1.133 0.315 2.218 1.702 0.93  1.218 2.295]  max diff vs numpy 999.74 %    2.4 s
+  B32R 1/member (125 el)   groups [1.04700e+00 1.60000e-01 8.82486e+02 1.40400e+00 7.41000e-01 1.05900e+00
+ 2.31300e+00]  max diff vs numpy 183685.92 %    1.5 s
+
+worst group-util difference vs numpy over all designs:
+  U1                 0.36 %
+  numpy frame        0.00 %
+  B32R per2        20591.38 %
+  B32R per8        12038.18 %
+  B32R 1/member    183685.92 %
+
+U1 GATE (within 1 % of the independent numpy frame): PASS

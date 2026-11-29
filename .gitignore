@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+runs/
+# large, regenerable solver output (python scripts/export_models.py)
+models/*/display_b32r/*.frd
+models/*/*/*.12d
+models/*/*/*.cvg
+models/*/*/*.sta
+models/jacket_*/*/*.dat
+models/jacket_*/*/*.frd
+
+# local tool settings
+.claude/
+CLAUDE.md

@@ -1,0 +1,4 @@
+﻿network loaded in 1.1 s: 139,248 neurons, 129 sugar, 65 bitter, MN9 idx [138940, 34417]
+sugar only     : MN9 R= 150.0 Hz  L= 111.6 Hz  (68.7 s)
+sugar + bitter : MN9 R=  14.4 Hz  L=   8.8 Hz  (67.8 s)
+GATE: PASS

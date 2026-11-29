@@ -1,0 +1,13 @@
+random pool: 2000 designs, 135 feasible (6.8 %), best 378.3 t
+  random search, budget   50: median best 529.1 t (10-90 %: 396.9-715.8), no feasible found in 2 % of runs
+  random search, budget  200: median best 447.9 t (10-90 %: 379.5-518.9), no feasible found in 0 % of runs
+  random search, budget 1000: median best 378.3 t (10-90 %: 378.3-396.9), no feasible found in 0 % of runs
+DE: 3255 objective evaluations, 30 generations
+
+real CalculiX solves this run: 4750, ledger total 4759, 33.4 min
+OC4-like reference [5, 5, 7, 7, 7, 7, 7]: 676.1 t, util 0.826
+resize + descent   [4, 2, 0, 4, 3, 2, 0]    339.3 t  util_max 0.922  feasible True  groups [0.92, 0.73, 0.48, 0.87, 0.78, 0.88, 0.39]
+random pool best   [4, 2, 1, 5, 4, 3, 5]    378.3 t  util_max 0.956  feasible True  groups [0.96, 0.75, 0.35, 0.62, 0.59, 0.6, 0.21]
+scipy DE           [4, 2, 0, 4, 3, 2, 0]    339.3 t  util_max 0.922  feasible True  groups [0.92, 0.73, 0.48, 0.87, 0.78, 0.88, 0.39]
+
+BEST-KNOWN (this run): 339.3 t from resize + descent, [4, 2, 0, 4, 3, 2, 0]

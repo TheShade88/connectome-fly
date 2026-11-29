@@ -1,0 +1,286 @@
+<title>Fly Brain Taste Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap">
+<style>
+/* Layout: one column; instrument-style stage (3D view) above a strip-chart of MN9, notes below. Single dark theme by choice. */
+:root {
+  --bg: #121417;        /* graphite, cool bias */
+  --panel: #1a1d21;
+  --line: #2b3036;
+  --fg: #e8ebee;
+  --muted: #9aa2aa;
+  --sugar: #1fae7c;     /* same hues as the GIFs: aqua, orange, blue */
+  --bitter: #e0612c;
+  --other: #3d8ae6;
+  --mn9: #ffffff;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: dark;
+}
+html, body { background: var(--bg); color: var(--fg); }
+body { font-family: var(--body); font-size: 15px; line-height: 1.5; padding-inline: 16px; padding-block: 20px 40px; }
+.wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 4vw, 38px); line-height: 1.1; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+.lede { color: var(--muted); margin: 6px 0 0; max-width: 72ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.group { display: flex; align-items: center; gap: 8px; }
+.group > .lab { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button, .btn { font: 500 13px/1 var(--body); color: var(--fg); background: transparent; border: 0; padding: 9px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.btn { border: 1px solid var(--line); border-radius: 6px; min-width: 76px; }
+.btn:hover, .seg button:hover { background: var(--panel); }
+.seg button[aria-pressed="true"]:hover { background: var(--fg); }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--other); outline-offset: 2px; }
+select { font: 13px var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 7px 8px; }
+.time { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; min-width: 0; }
+.time input { flex: 1; min-width: 0; accent-color: var(--fg); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.stage { position: relative; border: 1px solid var(--line); border-radius: 8px; background: radial-gradient(ellipse at 50% 45%, #181b1f 0%, var(--bg) 70%); height: min(68vh, 640px); min-height: 360px; overflow: hidden; touch-action: none; }
+#gl { width: 100%; height: 100%; display: block; cursor: grab; }
+#gl:active { cursor: grabbing; }
+.hud { position: absolute; left: 14px; top: 12px; display: grid; gap: 2px; pointer-events: none; font-size: 13px; }
+.hud .big { font-family: var(--mono); font-size: 22px; }
+.hud .k { color: var(--muted); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+.legend { position: absolute; left: 14px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); pointer-events: none; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.hint { position: absolute; right: 14px; bottom: 12px; font-size: 12px; color: var(--muted); pointer-events: none; }
+.mn9 { position: absolute; width: 18px; height: 18px; margin: -9px 0 0 -9px; border: 1.5px solid var(--mn9); border-radius: 50%; pointer-events: none; transition: background 80ms; }
+.mn9.on { background: var(--mn9); box-shadow: 0 0 12px var(--mn9); }
+.mn9 span { position: absolute; left: 22px; top: -3px; white-space: nowrap; font: 500 12px var(--body); color: var(--mn9); }
+.trace { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); padding: 10px 12px 6px; }
+.trace .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; }
+.trace .head span:last-child { color: var(--muted); }
+#trace { width: 100%; height: 110px; display: block; }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px 28px; color: var(--muted); font-size: 14px; }
+.notes h2 { font: 600 13px var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg); margin: 0 0 4px; }
+.notes p { margin: 0 0 8px; max-width: 65ch; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+td, th { text-align: left; padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 500; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+td.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--fg); }
+.tablewrap { overflow-x: auto; }
+@media (max-width: 560px) { .stage { height: 62vh; } .hint { display: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A fly brain tasting a truss design</h1>
+    <p class="lede">A simulated fruit-fly brain judges structural designs. Member utilisation from the finite-element analysis is fed to its sugar-taste neurons; any overstress to its bitter-taste neurons. The feeding motor neuron MN9 decides. Every point below is a neuron at its real position, lit when it spikes.</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="Playback controls">
+    <div class="group"><span class="lab">Brain</span>
+      <div class="seg" id="segBrain">
+        <button id="bFly" data-v="flywire" aria-pressed="true">Female</button><button id="bMale" data-v="malecns" aria-pressed="false">Male</button>
+      </div></div>
+    <div class="group"><span class="lab">Design</span>
+      <div class="seg" id="segScen">
+        <button id="sOk" data-v="compliant" aria-pressed="true">Compliant</button><button id="sBad" data-v="overstressed" aria-pressed="false">Overstressed</button>
+      </div></div>
+    <div class="group"><button class="btn" id="play">Pause</button>
+      <select id="speed" aria-label="Playback speed"><option value="0.05">1/20 speed</option><option value="0.1" selected>1/10 speed</option><option value="0.25">1/4 speed</option></select>
+      <button class="btn" id="reset">Reset view</button></div>
+    <div class="time"><input id="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Brain time in milliseconds"><span class="mono" id="tlab">0 ms</span></div>
+  </div>
+
+  <div class="stage" id="stage">
+    <canvas id="gl" aria-label="3D view of the fly brain; drag to rotate, scroll or pinch to zoom"></canvas>
+    <div class="hud">
+      <span class="k" id="brainLab">Female fly</span>
+      <span id="driveLab">sugar 80 Hz</span>
+      <span class="big" id="activeLab">0</span><span class="k">neurons fired in the last 20 ms</span>
+    </div>
+    <div class="mn9" id="mn9"><span>MN9</span></div>
+    <div class="legend"><span><i style="background:var(--sugar)"></i>sugar taste neuron</span><span><i style="background:var(--bitter)"></i>bitter taste neuron</span><span><i style="background:var(--other)"></i>any other neuron</span><span><i style="border:1.5px solid var(--mn9)"></i>MN9 (filled when it fires)</span></div>
+    <div class="hint">Drag to rotate &middot; scroll to zoom &middot; right-drag to pan</div>
+  </div>
+
+  <div class="trace">
+    <div class="head"><span>MN9 firing rate, Hz (50 ms window)</span><span id="meanLab">mean over the trial: 0 Hz</span></div>
+    <canvas id="trace" aria-label="MN9 firing rate over the one-second trial"></canvas>
+  </div>
+
+  <div class="notes">
+    <div>
+      <h2>What happens</h2>
+      <p>One poke is one second of simulated brain time (leaky integrate-and-fire model of Shiu et al. 2024). The compliant design drives the sugar neurons at the rate its utilisation maps to; MN9 fires and the fly would eat. The same design with one overstressed member adds 200 Hz of bitter; MN9 goes silent and the design is rejected.</p>
+      <p>Both brains are run on the same random seed (9100). The female map covers the brain; the male map adds the ventral nerve cord, shown below the brain in the male view.</p>
+    </div>
+    <div>
+      <h2>The two pokes</h2>
+      <div class="tablewrap"><table id="stats"><thead><tr><th>Brain, design</th><th>input</th><th style="text-align:right">neurons fired</th><th style="text-align:right">MN9, Hz</th></tr></thead><tbody></tbody></table></div>
+      <p style="margin-top:8px">Outline: 30,000 randomly sampled neurons per brain. Male sensory neurons have no cell body in the volume and are drawn next to their strongest partner.</p>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const DATA = /*__DATA__*/null;
+const TAU = 15;                       // ms, glow decay (as in the GIFs)
+const css = getComputedStyle(document.documentElement);
+const COL = ["--other", "--sugar", "--bitter", "--mn9"].map(v => new THREE.Color(css.getPropertyValue(v).trim()));
+
+function dec(b64, Type) {
+  const s = atob(b64), u = new Uint8Array(s.length);
+  for (let k = 0; k < s.length; k++) u[k] = s.charCodeAt(k);
+  return new Type(u.buffer);
+}
+const BR = {};
+for (const [key, d] of Object.entries(DATA)) {
+  const p = dec(d.pos, Int16Array), n = p.length / 3, xyz = new Float32Array(p.length);
+  for (let k = 0; k < n; k++) {      // EM axes -> view axes (Y up)
+    const x = p[3 * k], y = p[3 * k + 1], z = p[3 * k + 2];
+    if (d.view === "front") { xyz[3 * k] = x; xyz[3 * k + 1] = -y; xyz[3 * k + 2] = -z; }
+    else { xyz[3 * k] = x; xyz[3 * k + 1] = -z; xyz[3 * k + 2] = y; }
+  }
+  const scen = {};
+  for (const [s, v] of Object.entries(d.scen)) scen[s] = { ...v, t: dec(v.t, Uint16Array), i: dec(v.i, Uint16Array) };
+  BR[key] = { ...d, xyz, role: dec(d.role, Uint8Array), scen };
+}
+
+const canvas = document.getElementById("gl"), stage = document.getElementById("stage");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 1, 20000);
+const controls = new THREE.OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+
+const vs = `attribute float glow; attribute vec3 aColor; uniform float uScale; varying float vG; varying vec3 vC;
+void main(){ vG = glow; vC = aColor; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+ gl_PointSize = glow > 0.02 ? (3.0 + 15.0 * glow) * uScale : 0.0; }`;
+const fs = `varying float vG; varying vec3 vC;
+void main(){ float r = length(gl_PointCoord - 0.5); if (r > 0.5 || vG < 0.02) discard;
+ float a = smoothstep(0.5, 0.05, r) * (0.35 + 0.65 * vG); gl_FragColor = vec4(vC * (0.55 + 0.6 * vG), a); }`;
+const activeMat = new THREE.ShaderMaterial({ vertexShader: vs, fragmentShader: fs, uniforms: { uScale: { value: 1 } },
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+const bgMat = new THREE.PointsMaterial({ color: 0x8a8f94, size: 1.4, sizeAttenuation: false, transparent: true, opacity: 0.26, depthWrite: false });
+
+let cur = null, objs = [], glow = null, glowAttr = null, radius = 400, centre = new THREE.Vector3();
+function build(key) {
+  for (const o of objs) { scene.remove(o); o.geometry.dispose(); }
+  const b = BR[key], nA = b.nActive;
+  const ga = new THREE.BufferGeometry();
+  ga.setAttribute("position", new THREE.BufferAttribute(b.xyz.subarray(0, 3 * nA), 3));
+  const c = new Float32Array(3 * nA);
+  for (let k = 0; k < nA; k++) { const col = COL[Math.min(b.role[k], 3)]; c[3 * k] = col.r; c[3 * k + 1] = col.g; c[3 * k + 2] = col.b; }
+  ga.setAttribute("aColor", new THREE.BufferAttribute(c, 3));
+  glow = new Float32Array(nA); glowAttr = new THREE.BufferAttribute(glow, 1); glowAttr.setUsage(THREE.DynamicDrawUsage);
+  ga.setAttribute("glow", glowAttr);
+  const gb = new THREE.BufferGeometry();
+  gb.setAttribute("position", new THREE.BufferAttribute(b.xyz.subarray(3 * nA), 3));
+  objs = [new THREE.Points(gb, bgMat), new THREE.Points(ga, activeMat)];
+  objs.forEach(o => scene.add(o));
+  gb.computeBoundingSphere(); radius = gb.boundingSphere.radius; centre.copy(gb.boundingSphere.center);
+  cur = b; resetView();
+}
+function resetView() {
+  const half = THREE.MathUtils.degToRad(camera.fov / 2);           // fit the sphere in both height and width
+  const d = radius / Math.sin(Math.min(half, Math.atan(Math.tan(half) * camera.aspect))) * 0.95;
+  camera.position.set(centre.x, centre.y, centre.z + d); camera.near = d / 50; camera.far = d * 10; camera.updateProjectionMatrix();
+  controls.target.copy(centre); controls.update();
+}
+
+const state = { brain: "flywire", scen: "compliant", t: 0, playing: true, speed: 0.1 };
+const $ = id => document.getElementById(id);
+function lower(arr, v) { let lo = 0, hi = arr.length; while (lo < hi) { const m = (lo + hi) >> 1; if (arr[m] < v) lo = m + 1; else hi = m; } return lo; }
+
+function rateTrace(s, ro) {             // MN9 rate, 50 ms causal window, 5 ms grid
+  const out = new Float32Array(201), st = [];
+  for (let k = 0; k < s.i.length; k++) if (s.i[k] === ro) st.push(s.t[k] / 10);
+  for (let g = 0; g <= 200; g++) { const tg = g * 5; let c = 0; for (const x of st) if (x <= tg && x > tg - 50) c++; out[g] = c / 0.05; }
+  return out;
+}
+for (const b of Object.values(BR)) for (const s of Object.values(b.scen)) s.rate = rateTrace(s, b.readout);
+
+function updateGlow() {
+  const s = cur.scen[state.scen], T = state.t * 10;
+  glow.fill(0);
+  let k = lower(s.t, Math.max(0, T - 5 * TAU * 10)), recent = new Set();
+  for (; k < s.t.length && s.t[k] <= T; k++) {
+    const dt = (T - s.t[k]) / 10, i = s.i[k];
+    glow[i] += Math.exp(-dt / TAU);
+    if (dt <= 20) recent.add(i);
+  }
+  for (let i = 0; i < glow.length; i++) glow[i] = Math.min(glow[i], 1.5) / 1.5;
+  glowAttr.needsUpdate = true;
+  $("activeLab").textContent = recent.size.toLocaleString("en-GB");
+  const on = glow[cur.readout] > 0.15;
+  $("mn9").classList.toggle("on", on);
+}
+
+const tc = $("trace"), tctx = tc.getContext("2d");
+function drawTrace() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2), w = tc.clientWidth, h = tc.clientHeight;
+  if (tc.width !== Math.round(w * dpr)) { tc.width = Math.round(w * dpr); tc.height = Math.round(h * dpr); }
+  tctx.setTransform(dpr, 0, 0, dpr, 0, 0); tctx.clearRect(0, 0, w, h);
+  const L = 34, R = 8, Tp = 6, B = 18, ymax = 250, X = t => L + (w - L - R) * t / 1000, Y = v => Tp + (h - Tp - B) * (1 - v / ymax);
+  tctx.font = "11px " + css.getPropertyValue("--mono"); tctx.fillStyle = css.getPropertyValue("--muted"); tctx.strokeStyle = css.getPropertyValue("--line");
+  tctx.lineWidth = 1; tctx.textAlign = "right"; tctx.textBaseline = "middle";
+  for (const v of [0, 100, 200]) { tctx.beginPath(); tctx.moveTo(L, Y(v)); tctx.lineTo(w - R, Y(v)); tctx.stroke(); tctx.fillText(v, L - 6, Y(v)); }
+  tctx.textAlign = "center"; tctx.textBaseline = "top";
+  for (const t of [0, 250, 500, 750, 1000]) tctx.fillText(t + " ms", Math.min(Math.max(X(t), L + 14), w - R - 22), h - B + 4);
+  const r = cur.scen[state.scen].rate;
+  const line = (upto, color, width) => { tctx.beginPath(); tctx.strokeStyle = color; tctx.lineWidth = width;
+    for (let g = 0; g <= 200 && g * 5 <= upto; g++) { const x = X(g * 5), y = Y(r[g]); g ? tctx.lineTo(x, y) : tctx.moveTo(x, y); } tctx.stroke(); };
+  line(1000, css.getPropertyValue("--line"), 2);
+  line(state.t, css.getPropertyValue("--fg"), 2);
+  tctx.strokeStyle = css.getPropertyValue("--muted"); tctx.lineWidth = 1; tctx.beginPath(); tctx.moveTo(X(state.t), Tp); tctx.lineTo(X(state.t), h - B); tctx.stroke();
+}
+
+function labels() {
+  const s = cur.scen[state.scen];
+  $("brainLab").textContent = cur.label + ", " + cur.sub;
+  $("driveLab").textContent = (state.scen === "compliant" ? "Compliant design: " : "Overstressed design: ") + s.drive;
+  $("meanLab").textContent = "mean over the trial: " + s.mn9 + " Hz";
+}
+function fillStats() {
+  const tb = document.querySelector("#stats tbody"); tb.innerHTML = "";
+  for (const b of Object.values(BR)) for (const [k, s] of Object.entries(b.scen)) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${b.label}, ${k}</td><td>${s.drive}</td><td class="n">${s.nFired.toLocaleString("en-GB")}</td><td class="n">${s.mn9}</td>`;
+    tb.appendChild(tr);
+  }
+}
+
+function setSeg(id, v) { for (const b of $(id).querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.v === v)); }
+$("segBrain").addEventListener("click", e => { const v = e.target.dataset?.v; if (!v || v === state.brain) return; state.brain = v; setSeg("segBrain", v); build(v); labels(); });
+$("segScen").addEventListener("click", e => { const v = e.target.dataset?.v; if (!v) return; state.scen = v; setSeg("segScen", v); labels(); });
+$("play").addEventListener("click", () => { state.playing = !state.playing; $("play").textContent = state.playing ? "Pause" : "Play"; });
+$("speed").addEventListener("change", e => { state.speed = +e.target.value; });
+$("reset").addEventListener("click", resetView);
+$("scrub").addEventListener("input", e => { state.t = +e.target.value; state.playing = false; $("play").textContent = "Play"; });
+document.addEventListener("keydown", e => { if (e.code === "Space" && !["INPUT", "SELECT", "BUTTON"].includes(document.activeElement?.tagName)) { e.preventDefault(); $("play").click(); } });
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  activeMat.uniforms.uScale.value = renderer.getPixelRatio() * Math.max(0.6, h / 640);
+}
+new ResizeObserver(resize).observe(stage);
+
+const v3 = new THREE.Vector3();
+function placeMn9() {
+  const k = cur.readout; v3.set(cur.xyz[3 * k], cur.xyz[3 * k + 1], cur.xyz[3 * k + 2]).project(camera);
+  const el = $("mn9"); el.style.left = ((v3.x + 1) / 2 * stage.clientWidth) + "px"; el.style.top = ((1 - v3.y) / 2 * stage.clientHeight) + "px";
+  el.hidden = v3.z > 1;
+}
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { state.playing = false; state.t = 500; $("play").textContent = "Play"; }
+resize(); build("flywire"); labels(); fillStats();
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(now - last, 100); last = now;
+  if (state.playing) { state.t += dt * state.speed; if (state.t > 1000) state.t -= 1000; }
+  $("scrub").value = Math.round(state.t); $("tlab").textContent = Math.round(state.t) + " ms";
+  updateGlow(); controls.update(); renderer.render(scene, camera); placeMn9(); drawTrace();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
